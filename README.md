@@ -75,6 +75,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
 ## MODEL GRAPH
+<img width="1280" height="696" alt="EXP 6 MODEL GRAPH" src="https://github.com/user-attachments/assets/6a0d7e96-655f-4385-a424-b483c2f22e46" />
 
 ### A. Positive displacement of core
 
